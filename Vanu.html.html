@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+    <meta
+      name="description"
+      content="<!DOCTYPE html>"
+    />
+    <title>Vanu.html</title>
+    <meta name="created-at" content="08-02-2026 04:02 PM" />
+    <meta name="updated-at" content="08-02-2026 04:03 PM" />
+    
+    
+    
+    
+    <link rel="stylesheet" href="https://app.notesnook.com/assets/editor-styles.css?d=1690887574068">
+
+    <style>
+
+    .image-container {
+      display: block;
+    }
+    .image-container.align-right {
+      display: flex;
+      justify-content: end;
+    }
+    .image-container.align-center {
+      display: flex;
+      justify-content: center;
+    }
+    .image-container.float {
+      float: left;
+    }
+    .image-container.float.align-right {
+      float: right;
+    }
+
+    body {
+      background-color: transparent !important;
+      color: #202124;
+      font-family: "Open Sans", "Noto Sans", Frutiger, Calibri, Myriad, Arial, Ubuntu, Helvetica, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .math-block {
+      padding-top: 20px;
+      padding-bottom: 20px;
+    }
+    
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      color: #212121;
+    }
+
+    p {
+      margin-bottom: 0px;
+    }
+    
+    p[data-spacing="double"] {
+      margin-top: 1em;
+    }
+    
+    p[data-spacing="single"] {
+      margin-top: 0px;
+    }
+
+    p[data-spacing="single"]:empty {
+      margin-top: 1em;
+    }
+    
+    pre.codeblock {
+      overflow-x: auto;
+    }
+    
+    iframe {
+      max-width: 100% !important;
+      background-color: transparent !important;
+    }
+    
+    li > p {
+      margin-top: 0px;
+      margin-bottom: 10px;
+    }
+    
+    .checklist > li {
+      list-style: none;
+      margin: 0.25em 0;
+    }
+    
+    .checklist > li::before {
+      content: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cg%20id%3D%22checklist-unchecked%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Crect%20id%3D%22Rectangle%22%20width%3D%2215%22%20height%3D%2215%22%20x%3D%22.5%22%20y%3D%22.5%22%20fill-rule%3D%22nonzero%22%20stroke%3D%22%234C4C4C%22%20rx%3D%222%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E%0A");
+      cursor: pointer;
+      height: 1.1em;
+      margin-left: -2.5em;
+      margin-top: 0em;
+      position: absolute;
+      width: 1.5em;
+      padding-left: 1em;
+    }
+    
+    .checklist li.checked::before {
+      content: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cg%20id%3D%22checklist-checked%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Crect%20id%3D%22Rectangle%22%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%23008837%22%20fill-rule%3D%22nonzero%22%20rx%3D%222%22%2F%3E%3Cpath%20id%3D%22Path%22%20fill%3D%22%23FFF%22%20fill-rule%3D%22nonzero%22%20d%3D%22M11.5703186%2C3.14417309%20C11.8516238%2C2.73724603%2012.4164781%2C2.62829933%2012.83558%2C2.89774797%20C13.260121%2C3.17069355%2013.3759736%2C3.72932262%2013.0909105%2C4.14168582%20L7.7580587%2C11.8560195%20C7.43776896%2C12.3193404%206.76483983%2C12.3852142%206.35607322%2C11.9948725%20L3.02491697%2C8.8138662%20C2.66090143%2C8.46625845%202.65798871%2C7.89594698%203.01850234%2C7.54483354%20C3.373942%2C7.19866177%203.94940006%2C7.19592841%204.30829608%2C7.5386474%20L6.85276923%2C9.9684299%20L11.5703186%2C3.14417309%20Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E%0A");
+    }
+    
+    .checklist li.checked {
+      color: #505050;
+    }
+    
+    [dir="rtl"] .checklist > li::before {
+      margin-left: 0;
+      margin-right: -1.5em;
+    }
+    
+    blockquote {
+      border-left: 5px solid #e5e5e5;
+      padding-left: 10px;
+      margin-top: 0px;
+    }
+    
+    code:not(pre code) {
+      background-color: #f7f7f7;
+      border: 1px solid #e5e5e5;
+      border-radius: 5px;
+      padding: 3px 5px 0px 5px;
+      font-family: Hack, Consolas, "Andale Mono", "Lucida Console", "Liberation Mono", "Courier New", Courier, monospace !important;
+      font-size: 10pt !important;
+    }
+    
+    .ProseMirror code > span {
+      font-family: Hack, Consolas, "Andale Mono", "Lucida Console", "Liberation Mono", "Courier New", Courier, monospace !important;
+    }
+    
+    pre {
+      padding: 10px;
+      background-color: #e5e5e5;
+      border-radius: 5px;
+      font-family: Hack, Consolas, "Andale Mono", "Lucida Console", "Liberation Mono", "Courier New", Courier, monospace !important;
+        margin-bottom: 16px !important;
+    }
+    
+    table {
+      border-collapse: collapse;
+      margin: 0;
+      overflow: hidden;
+      table-layout: fixed;
+    }
+    
+    table td,
+    table th {
+      border: 1px solid #e5e5e5;
+      box-sizing: border-box;
+      min-width: 1em;
+      padding: 3px 5px;
+      position: relative;
+      vertical-align: top;
+    }
+    
+    table td > *,
+    table th > * {
+      margin-bottom: 0;
+    }
+    
+    table th {
+      background-color: #f7f7f7;
+      font-weight: bold;
+      text-align: left;
+    }
+    table p {
+      margin: 0;
+    }
+    </style>
+    <style>
+      code[class*=language-],pre[class*=language-]{color:#f8f8f2;background:0 0;text-shadow:0 1px rgba(0,0,0,.3);font-family:Consolas,Monaco,'Andale Mono','Ubuntu Mono',monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:1em;margin:.5em 0;overflow:auto;border-radius:.3em}:not(pre)>code[class*=language-],pre[class*=language-]{background:#282a36}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal}.token.cdata,.token.comment,.token.doctype,.token.prolog{color:#6272a4}.token.punctuation{color:#f8f8f2}.namespace{opacity:.7}.token.constant,.token.deleted,.token.property,.token.symbol,.token.tag{color:#ff79c6}.token.boolean,.token.number{color:#bd93f9}.token.attr-name,.token.builtin,.token.char,.token.inserted,.token.selector,.token.string{color:#50fa7b}.language-css .token.string,.style .token.string,.token.entity,.token.operator,.token.url,.token.variable{color:#f8f8f2}.token.atrule,.token.attr-value,.token.class-name,.token.function{color:#f1fa8c}.token.keyword{color:#8be9fd}.token.important,.token.regex{color:#ffb86c}.token.bold,.token.important{font-weight:700}.token.italic{font-style:italic}.token.entity{cursor:help}
+    </style>
+  </head>
+  <body>
+    <h1>Vanu.html</h1>
+    <p data-block-id="pRWVpoGT" data-spacing="double">&lt;!DOCTYPE html&gt;</p><p data-block-id="ihPzexEa" data-spacing="double">&lt;html lang="en"&gt;</p><p data-block-id="3VZD_lJr" data-spacing="double">&lt;head&gt;</p><p data-block-id="AogEidN1" data-spacing="double">&lt;meta charset="UTF-8"&gt;</p><p data-block-id="dtlJcyLz" data-spacing="double">&lt;title&gt;For My Vanuu 💖&lt;/title&gt;</p><p data-block-id="5mNBeDey" data-spacing="double">&lt;style&gt;</p><p data-block-id="MTLH7q7S" data-spacing="double">body {</p><p data-block-id="Sw-bLDtn" data-spacing="double">    margin: 0;</p><p data-block-id="JpdPPce3" data-spacing="double">    font-family: 'Segoe UI', sans-serif;</p><p data-block-id="Mr6Y6_rO" data-spacing="double">    background: linear-gradient(135deg, #ffd6e8, #ffeaf4);</p><p data-block-id="bDM-q0ss" data-spacing="double">    overflow: hidden;</p><p data-block-id="zFEWTMso" data-spacing="double">    text-align: center;</p><p data-block-id="rVT2S8Fm" data-spacing="double">}</p><p data-block-id="UDxome6t" data-spacing="double"><br></p><p data-block-id="mg389Y5S" data-spacing="double">.container {</p><p data-block-id="YqLFlxCY" data-spacing="double">    position: relative;</p><p data-block-id="LY5q5Rjd" data-spacing="double">    top: 50%;</p><p data-block-id="-50qlD3m" data-spacing="double">    transform: translateY(-50%);</p><p data-block-id="bJu0Jzqy" data-spacing="double">    padding: 20px;</p><p data-block-id="wGPNaVGI" data-spacing="double">}</p><p data-block-id="HcuUCT6b" data-spacing="double"><br></p><p data-block-id="ZC-lYX9p" data-spacing="double">h1 {</p><p data-block-id="Lk_i8noi" data-spacing="double">    color: #ff4d88;</p><p data-block-id="aIQ-FdKb" data-spacing="double">    font-size: 3em;</p><p data-block-id="WPxIt2RI" data-spacing="double">}</p><p data-block-id="OpKeVN_A" data-spacing="double"><br></p><p data-block-id="MbbioRDw" data-spacing="double">p {</p><p data-block-id="i-6_q2-k" data-spacing="double">    color: #444;</p><p data-block-id="9oHrvy66" data-spacing="double">    font-size: 1.2em;</p><p data-block-id="eP3jXpVt" data-spacing="double">    max-width: 600px;</p><p data-block-id="4FxCU4lE" data-spacing="double">    margin: auto;</p><p data-block-id="EnN-RPlM" data-spacing="double">}</p><p data-block-id="XuWRccVO" data-spacing="double"><br></p><p data-block-id="A5hQhxYM" data-spacing="double">.buttons {</p><p data-block-id="40cJjUlv" data-spacing="double">    margin-top: 30px;</p><p data-block-id="StiMPPXg" data-spacing="double">}</p><p data-block-id="nE_dFNra" data-spacing="double"><br></p><p data-block-id="RwoY6Hh_" data-spacing="double">button {</p><p data-block-id="4EV3i-a_" data-spacing="double">    font-size: 1.2em;</p><p data-block-id="uzzD-zJ8" data-spacing="double">    padding: 12px 25px;</p><p data-block-id="Fp_HLBGa" data-spacing="double">    border-radius: 30px;</p><p data-block-id="6aEhhnfP" data-spacing="double">    border: none;</p><p data-block-id="_1-99uO1" data-spacing="double">    margin: 10px;</p><p data-block-id="FcYmUFQ8" data-spacing="double">    cursor: pointer;</p><p data-block-id="Ou_oFu0a" data-spacing="double">    transition: 0.3s;</p><p data-block-id="qkO8-3O5" data-spacing="double">}</p><p data-block-id="Y_BQ4nhs" data-spacing="double"><br></p><p data-block-id="Mw1AGTwi" data-spacing="double">.yes {</p><p data-block-id="AnABrmJC" data-spacing="double">    background: #ff4d88;</p><p data-block-id="_BrmE5yf" data-spacing="double">    color: white;</p><p data-block-id="mn0yAfOD" data-spacing="double">}</p><p data-block-id="Ov6qAKpL" data-spacing="double"><br></p><p data-block-id="l5grywY2" data-spacing="double">.no {</p><p data-block-id="ktnLne1M" data-spacing="double">    background: #ccc;</p><p data-block-id="dnV73qDi" data-spacing="double">}</p><p data-block-id="XLG7-Qlz" data-spacing="double"><br></p><p data-block-id="ndCrta7J" data-spacing="double">button:hover {</p><p data-block-id="WTyC8YfS" data-spacing="double">    transform: scale(1.1);</p><p data-block-id="7YOp7TAY" data-spacing="double">}</p><p data-block-id="5eEOnDq1" data-spacing="double"><br></p><p data-block-id="4qeAgXBb" data-spacing="double">#message {</p><p data-block-id="2c6LyoTg" data-spacing="double">    font-size: 2em;</p><p data-block-id="c-WO3Xce" data-spacing="double">    color: #ff4d88;</p><p data-block-id="eYs8HzM_" data-spacing="double">    margin-top: 30px;</p><p data-block-id="Fq_iKp-Y" data-spacing="double">    display: none;</p><p data-block-id="Ktet373J" data-spacing="double">}</p><p data-block-id="mJwiPxzy" data-spacing="double"><br></p><p data-block-id="9nGaCk6d" data-spacing="double">/* hearts */</p><p data-block-id="CW8g3A2D" data-spacing="double">.heart {</p><p data-block-id="HADtbkSM" data-spacing="double">    position: absolute;</p><p data-block-id="O5Kd9NL2" data-spacing="double">    width: 20px;</p><p data-block-id="Yc4YGw4o" data-spacing="double">    height: 20px;</p><p data-block-id="pq1hWitW" data-spacing="double">    background: red;</p><p data-block-id="NfDtrtz0" data-spacing="double">    transform: rotate(45deg);</p><p data-block-id="VvMvBtOH" data-spacing="double">    animation: float 6s infinite;</p><p data-block-id="oII7DeZG" data-spacing="double">}</p><p data-block-id="DQSWi6eu" data-spacing="double"><br></p><p data-block-id="1yEHTfYT" data-spacing="double">.heart:before,</p><p data-block-id="lpOfA7Wv" data-spacing="double">.heart:after {</p><p data-block-id="aI2gT2_C" data-spacing="double">    content: '';</p><p data-block-id="_UBs_Edf" data-spacing="double">    width: 20px;</p><p data-block-id="WYB7Cy7Z" data-spacing="double">    height: 20px;</p><p data-block-id="BLFFPDcS" data-spacing="double">    background: red;</p><p data-block-id="NiCTTSpa" data-spacing="double">    border-radius: 50%;</p><p data-block-id="_fzNju7O" data-spacing="double">    position: absolute;</p><p data-block-id="BUmd1SWw" data-spacing="double">}</p><p data-block-id="1vlUAywb" data-spacing="double"><br></p><p data-block-id="I49zz1Nw" data-spacing="double">.heart:before {</p><p data-block-id="YdKcMusH" data-spacing="double">    top: -10px;</p><p data-block-id="XospCpsg" data-spacing="double">    left: 0;</p><p data-block-id="If9lt0Au" data-spacing="double">}</p><p data-block-id="Aq8uge9f" data-spacing="double"><br></p><p data-block-id="OMXIP63l" data-spacing="double">.heart:after {</p><p data-block-id="7tIeDvyA" data-spacing="double">    left: -10px;</p><p data-block-id="DIzxvRz2" data-spacing="double">    top: 0;</p><p data-block-id="yjOPuZbk" data-spacing="double">}</p><p data-block-id="IFJHpZw2" data-spacing="double"><br></p><p data-block-id="-AVy2gDh" data-spacing="double">@keyframes float {</p><p data-block-id="Frc8USm3" data-spacing="double">    0% { bottom: -10%; opacity: 0; }</p><p data-block-id="dgMPzi7O" data-spacing="double">    50% { opacity: 1; }</p><p data-block-id="Wffviw5u" data-spacing="double">    100% { bottom: 110%; opacity: 0; }</p><p data-block-id="RQzDrAWH" data-spacing="double">}</p><p data-block-id="u-mcbV32" data-spacing="double">&lt;/style&gt;</p><p data-block-id="CL7le07J" data-spacing="double">&lt;/head&gt;</p><p data-block-id="LzUMar7o" data-spacing="double">&lt;body&gt;</p><p data-block-id="yIY2K0CD" data-spacing="double"><br></p><p data-block-id="RfoydggS" data-spacing="double">&lt;div class="container"&gt;</p><p data-block-id="3LeN_mpD" data-spacing="double">    &lt;h1&gt;Vanuu 💖&lt;/h1&gt;</p><p data-block-id="Tz7J1-53" data-spacing="double">    &lt;p&gt;</p><p data-block-id="7cTBIhWN" data-spacing="double">        Hey my baby, my bubu, my babu, my bacha, my jaan…  </p><p data-block-id="3jk_EkHu" data-spacing="double">        &lt;br&gt;&lt;br&gt;</p><p data-block-id="HOvcMvCY" data-spacing="double">        I don’t just love you for one thing —  </p><p data-block-id="2YUXI8rs" data-spacing="double">        I love the way you breathe, the way you exist, the way you make my world feel softer and brighter just by being in it.  </p><p data-block-id="ikK8HEy-" data-spacing="double">        &lt;br&gt;&lt;br&gt;</p><p data-block-id="kSRqTO-8" data-spacing="double">        Vanshika, you are my peace, my happiness, my favorite thought.</p><p data-block-id="M8RH4AEl" data-spacing="double">        &lt;br&gt;&lt;br&gt;</p><p data-block-id="UskM7mWw" data-spacing="double">        Will you be mine forever? 💕</p><p data-block-id="pTKZPYfI" data-spacing="double">    &lt;/p&gt;</p><p data-block-id="CBCBX2d-" data-spacing="double"><br></p><p data-block-id="TTJd3ic4" data-spacing="double">    &lt;div class="buttons"&gt;</p><p data-block-id="p4KMWvpZ" data-spacing="double">        &lt;button class="yes" onclick="yes()"&gt;Yes, always 💖&lt;/button&gt;</p><p data-block-id="V230n0ts" data-spacing="double">        &lt;button class="no" onmouseover="moveNo()"&gt;No 🙈&lt;/button&gt;</p><p data-block-id="HgIXab2C" data-spacing="double">    &lt;/div&gt;</p><p data-block-id="eyVmN3iO" data-spacing="double"><br></p><p data-block-id="okl5kIgw" data-spacing="double">    &lt;div id="message"&gt;</p><p data-block-id="C8MoIPEm" data-spacing="double">        YAYYY 🥹💞 I love you so much Vanuu!  </p><p data-block-id="7mh0qfmy" data-spacing="double">        &lt;br&gt;– Your Mayank 💖</p><p data-block-id="tzu0BDE2" data-spacing="double">    &lt;/div&gt;</p><p data-block-id="LDo7Iji3" data-spacing="double">&lt;/div&gt;</p><p data-block-id="tGJui9Wx" data-spacing="double"><br></p><p data-block-id="Wzw3EyVY" data-spacing="double">&lt;script&gt;</p><p data-block-id="cu_6SiEi" data-spacing="double">function yes() {</p><p data-block-id="LaKHc-Jn" data-spacing="double">    document.getElementById("message").style.display = "block";</p><p data-block-id="CYuV6Pzy" data-spacing="double">}</p><p data-block-id="BqKMLxRD" data-spacing="double"><br></p><p data-block-id="pP4Hj51I" data-spacing="double">function moveNo() {</p><p data-block-id="zLc9PlNk" data-spacing="double">    let btn = document.querySelector(".no");</p><p data-block-id="pb0aIzC1" data-spacing="double">    let x = Math.random() * (window.innerWidth - btn.clientWidth);</p><p data-block-id="bMYTroM-" data-spacing="double">    let y = Math.random() * (window.innerHeight - btn.clientHeight);</p><p data-block-id="5jpEyiBM" data-spacing="double">    btn.style.position = "absolute";</p><p data-block-id="Es1e_DDQ" data-spacing="double">    btn.style.left = x + "px";</p><p data-block-id="P8pkXHkR" data-spacing="double">    btn.style.top = y + "px";</p><p data-block-id="Fyd9zCql" data-spacing="double">}</p><p data-block-id="7IiidtOT" data-spacing="double"><br></p><p data-block-id="ZsMLhtbq" data-spacing="double">// generate hearts</p><p data-block-id="KhqruhNl" data-spacing="double">setInterval(() =&gt; {</p><p data-block-id="ujB-cnD1" data-spacing="double">    let heart = document.createElement("div");</p><p data-block-id="Ch9c1Bya" data-spacing="double">    heart.className = "heart";</p><p data-block-id="feomqMPy" data-spacing="double">    heart.style.left = Math.random() * 100 + "vw";</p><p data-block-id="0HQPTEVQ" data-spacing="double">    heart.style.background = "#ff4d88";</p><p data-block-id="O0NDWVod" data-spacing="double">    document.body.appendChild(heart);</p><p data-block-id="_cpxpQQ2" data-spacing="double">    setTimeout(() =&gt; heart.remove(), 6000);</p><p data-block-id="ZgaTvrT3" data-spacing="double">}, 300);</p><p data-block-id="w-LPMRaY" data-spacing="double">&lt;/script&gt;</p><p data-block-id="hzzmq7so" data-spacing="double"><br></p><p data-block-id="AOl4R14K" data-spacing="double">&lt;/body&gt;</p><p data-block-id="nxZC5EdU" data-spacing="double">&lt;/html&gt;</p>
+  </body>
+</html>
